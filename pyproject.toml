@@ -1,0 +1,7 @@
+[project]
+name = "ex-1"
+version = "0.1.0"
+description = "O código captura em frames todos os objetos de cor vermelha, e coloca num retângulo"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
