@@ -1,7 +1,7 @@
 import cv2
 import numpy as np
 
-img = cv2.imread("LenaCinza.jpg")
+img = cv2.imread("lena.jpeg")
 
 if img is None:
     raise FileNotFoundError("Imagem não encontrada!")
