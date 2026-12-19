@@ -92,5 +92,5 @@ Abaixo está a trilha de tópicos abordados neste repositório, organizada por n
 
 Este é um repositório de aprendizado contínuo. Sugestões, correções e dicas são sempre bem-vindas!
 
-* **LinkedIn:** [Seu Nome](https://www.linkedin.com/in/josejsfernandes/?locale=pt-BR)
-* **GitHub:** [@seu-usuario](https://github.com/Jjonasfernandes)
+* **LinkedIn:** [Jonas Fernandes](https://www.linkedin.com/in/josejsfernandes/?locale=pt-BR)
+* **GitHub:** [@Jonas Fernandes](https://github.com/Jjonasfernandes)
